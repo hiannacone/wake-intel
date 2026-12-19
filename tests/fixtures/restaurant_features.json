@@ -1,0 +1,170 @@
+[
+ {
+  "attributes": {
+   "NAME": "AUBREY & PEEDIE'S GRILL",
+   "ADDRESS1": "38 N MAIN ST ",
+   "CITY": "WENDELL",
+   "FACILITYTYPE": "1 - Restaurant",
+   "X": -78.36945556,
+   "Y": 35.78246291
+  },
+  "geometry": {
+   "x": -78.36945808700493,
+   "y": 35.782469999731404
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "ANGUS BARN",
+   "ADDRESS1": "9401 GLENWOOD AVE ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "1 - Restaurant",
+   "X": -78.76417626,
+   "Y": 35.89836431
+  },
+  "geometry": {
+   "x": -78.76417891323648,
+   "y": 35.898371413210654
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "BOJANGLES # 3",
+   "ADDRESS1": "1013 NEW BERN AVE ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "1 - Restaurant",
+   "X": -78.62298982,
+   "Y": 35.78024775
+  },
+  "geometry": {
+   "x": -78.62299241932628,
+   "y": 35.78025482695889
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "BOJANGLES # 2",
+   "ADDRESS1": "4405 FALLS OF NEUSE RD ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "1 - Restaurant",
+   "X": -78.61244606,
+   "Y": 35.84129524
+  },
+  "geometry": {
+   "x": -78.61244866812525,
+   "y": 35.8413023295369
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "BOJANGLES #11",
+   "ADDRESS1": "7525 KNIGHTDALE BLVD",
+   "CITY": "KNIGHTDALE",
+   "FACILITYTYPE": "1 - Restaurant",
+   "X": -78.47567193,
+   "Y": 35.79946349
+  },
+  "geometry": {
+   "x": -78.47567449405867,
+   "y": 35.799470580353905
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "BOJANGLES #12",
+   "ADDRESS1": "3808 WESTERN BLVD ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "1 - Restaurant",
+   "X": -78.68874338,
+   "Y": 35.7852001
+  },
+  "geometry": {
+   "x": -78.68874599950634,
+   "y": 35.78520717371788
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "LARRY'S SUPERMARKET - MEAT MARKET",
+   "ADDRESS1": "2041 MILBURNIE RD ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "30 - Meat Market",
+   "X": -78.61292832,
+   "Y": 35.78878125
+  },
+  "geometry": {
+   "x": -78.6129309223873,
+   "y": 35.78878833496422
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "SAM'S CLUB #8223 MEAT MARKET",
+   "ADDRESS1": "2537 S SAUNDERS ST ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "30 - Meat Market",
+   "X": -78.64662048,
+   "Y": 35.75036893
+  },
+  "geometry": {
+   "x": -78.64662309233461,
+   "y": 35.75037600000754
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "HARRIS TEETER #289 MEAT MARKET",
+   "ADDRESS1": "2603 GLENWOOD AVE ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "30 - Meat Market",
+   "X": -78.66062738,
+   "Y": 35.81550133
+  },
+  "geometry": {
+   "x": -78.66062999943547,
+   "y": 35.81550841371302
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "PAULS CASH GROCERY MEAT MARKET",
+   "ADDRESS1": "7301 POOLE RD ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "30 - Meat Market",
+   "X": -78.51574177,
+   "Y": 35.75588643
+  },
+  "geometry": {
+   "x": -78.51574433834806,
+   "y": 35.75589350316759
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "HARRIS TEETER #21 MEAT MARKET",
+   "ADDRESS1": "500 OBERLIN RD ",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "30 - Meat Market",
+   "X": -78.66105896,
+   "Y": 35.79148992
+  },
+  "geometry": {
+   "x": -78.66106158088975,
+   "y": 35.79149699973599
+  }
+ },
+ {
+  "attributes": {
+   "NAME": "HARRIS TEETER #69 MEAT MARKET",
+   "ADDRESS1": "3201-123 EDWARDS MILL RD",
+   "CITY": "RALEIGH",
+   "FACILITYTYPE": "30 - Meat Market",
+   "X": -78.70695545,
+   "Y": 35.82544758
+  },
+  "geometry": {
+   "x": -78.70695808666805,
+   "y": 35.825454670449396
+  }
+ }
+]

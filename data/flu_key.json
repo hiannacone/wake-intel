@@ -1,0 +1,19 @@
+{
+ "Agricultural": "Agriculture & forestry; the dominant designation in eastern Wake",
+ "Residential": "All residential densities as mapped by the area plan",
+ "OS_Floodplain": "Open space constrained by mapped floodplain \u2014 effectively undevelopable",
+ "Open Space": "Protected / dedicated open space",
+ "Recreational": "Active parks and recreation",
+ "Commercial": "Retail, service and office commercial",
+ "Civic": "Civic & institutional (schools, government, churches)",
+ "Light Industrial": "Light manufacturing, warehousing, flex",
+ "Golf Course": "Golf course",
+ "Cemetery": "Cemetery",
+ "Institutional": "Category present in the Lower Neuse land use model",
+ "Industrial": "Category present in the Lower Neuse land use model",
+ "Forestry": "Category present in the Lower Neuse land use model",
+ "Vacant": "Category present in the Lower Neuse land use model",
+ "Open Space Floodplain": "Category present in the Lower Neuse land use model",
+ "Agriculture": "Category present in the Lower Neuse land use model",
+ "Utility Conservation": "Category present in the Lower Neuse land use model"
+}

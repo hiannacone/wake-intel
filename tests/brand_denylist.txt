@@ -1,0 +1,2 @@
+# Company names that must never appear anywhere in dist/index.html, including the data.
+# One per line, matched case-insensitively. Add any name you want the build to reject.

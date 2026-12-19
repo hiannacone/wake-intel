@@ -1,0 +1,74 @@
+[
+ {
+  "n": "WakeMed Raleigh Campus",
+  "a": "3000 New Bern Ave, Raleigh",
+  "t": "Acute Care Hospital",
+  "o": "Voluntary non-profit",
+  "er": true,
+  "r": "4",
+  "ph": "(919) 350-8000",
+  "x": -78.5893,
+  "y": 35.785823,
+  "g": "census"
+ },
+ {
+  "n": "UNC Rex Hospital",
+  "a": "4420 Lake Boone Trail, Raleigh",
+  "t": "Acute Care Hospital",
+  "o": "Government - State",
+  "er": true,
+  "r": "5",
+  "ph": "(919) 784-3100",
+  "x": -78.70247,
+  "y": 35.815523,
+  "g": "census"
+ },
+ {
+  "n": "WakeMed Cary Hospital",
+  "a": "1900 Kildaire Farm Rd, Cary",
+  "t": "Acute Care Hospital",
+  "o": "Voluntary non-profit",
+  "er": true,
+  "r": "5",
+  "ph": "(919) 350-2550",
+  "x": -78.780052,
+  "y": 35.74061,
+  "g": "census"
+ },
+ {
+  "n": "Holly Hill Mental Health Services",
+  "a": "3019 Falstaff Rd, Raleigh",
+  "t": "Psychiatric Hospital",
+  "o": "Proprietary",
+  "er": false,
+  "r": null,
+  "ph": "(919) 250-7000",
+  "x": -78.584383,
+  "y": 35.78221,
+  "g": "census"
+ },
+ {
+  "n": "Triangle Springs",
+  "a": "10901 World Trade Blvd, Raleigh",
+  "t": "Psychiatric Hospital",
+  "o": "Proprietary",
+  "er": false,
+  "r": null,
+  "ph": "(919) 746-8900",
+  "x": -78.815156,
+  "y": 35.902606,
+  "g": "esri"
+ },
+ {
+  "n": "Raleigh Oaks Behavioral Health",
+  "a": "3200 Waterfield Dr, Garner",
+  "t": "Psychiatric Hospital",
+  "o": "Proprietary",
+  "er": false,
+  "r": null,
+  "ph": "(919) 504-1333",
+  "x": -78.561025,
+  "y": 35.678125,
+  "g": "esri"
+ }
+]

@@ -1,0 +1,215 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-19T06:31:34Z",
+  "timestamp_areas_base": "2026-12-19T03:04:34Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 693482656,
+   "lat": 35.904948,
+   "lon": -78.6011201,
+   "tags": {
+    "addr:city": "Raleigh",
+    "addr:housenumber": "9600",
+    "addr:postcode": "27615",
+    "addr:state": "NC",
+    "addr:street": "Falls of Neuse Road",
+    "branch": "Falls Pointe",
+    "brand": "Harris Teeter",
+    "brand:wikidata": "Q5665067",
+    "name": "Harris Teeter",
+    "opening_hours": "PH,Mo-Su 06:00-23:00",
+    "phone": "+1 919-676-6614",
+    "ref": "09700136",
+    "shop": "supermarket",
+    "website": "https://www.harristeeter.com/stores/grocery/nc/raleigh/falls-pointe/097/00136",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 729687624,
+   "lat": 35.8860239,
+   "lon": -78.6606799,
+   "tags": {
+    "brand": "Food Lion",
+    "brand:wikidata": "Q1435950",
+    "name": "Food Lion",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "type": "node",
+   "id": 821354490,
+   "lat": 35.8235449,
+   "lon": -78.5896006,
+   "tags": {
+    "addr:city": "Raleigh",
+    "addr:housenumber": "3151",
+    "addr:postcode": "27604",
+    "addr:state": "NC",
+    "addr:street": "Capital Boulevard",
+    "brand": "Food Lion",
+    "brand:wikidata": "Q1435950",
+    "name": "Food Lion",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "type": "node",
+   "id": 821995253,
+   "lat": 35.8453896,
+   "lon": -78.5787629,
+   "tags": {
+    "brand": "Food Lion",
+    "brand:wikidata": "Q1435950",
+    "name": "Food Lion",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "type": "node",
+   "id": 821995268,
+   "lat": 35.8363949,
+   "lon": -78.6009161,
+   "tags": {
+    "addr:housenumber": "2215",
+    "addr:street": "New Hope Church Rd",
+    "name": "International Foods",
+    "phone": "+1-919-850-2400",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "type": "node",
+   "id": 904099403,
+   "lat": 35.9058736,
+   "lon": -78.5893035,
+   "tags": {
+    "brand": "Food Lion",
+    "brand:wikidata": "Q1435950",
+    "name": "Food Lion",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 904273084,
+   "lat": 35.9407941,
+   "lon": -78.5592576,
+   "tags": {
+    "addr:housenumber": "13200",
+    "addr:postcode": "27614",
+    "addr:street": "Falls of Neuse Road",
+    "brand": "Food Lion",
+    "brand:wikidata": "Q1435950",
+    "check_date": "2026-07-25",
+    "name": "Food Lion",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 904273153,
+   "lat": 35.9443476,
+   "lon": -78.5046638,
+   "tags": {
+    "addr:city": "Wake Forest",
+    "addr:housenumber": "3638",
+    "addr:postcode": "27587",
+    "addr:state": "NC",
+    "addr:street": "Rogers Road",
+    "branch": "Heritage Station",
+    "brand": "Harris Teeter",
+    "brand:wikidata": "Q5665067",
+    "name": "Harris Teeter",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "phone": "+1 919-562-9531",
+    "ref": "09700043",
+    "shop": "supermarket",
+    "website": "https://www.harristeeter.com/stores/grocery/nc/wake-forest/heritage-station/097/00043"
+   }
+  },
+  {
+   "type": "node",
+   "id": 904499011,
+   "lat": 35.8917219,
+   "lon": -78.5997024,
+   "tags": {
+    "brand": "Food Lion",
+    "brand:wikidata": "Q1435950",
+    "name": "Food Lion",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 904508318,
+   "lat": 35.8654988,
+   "lon": -78.6182743,
+   "tags": {
+    "addr:city": "Raleigh",
+    "addr:housenumber": "6024",
+    "addr:postcode": "27609",
+    "addr:state": "NC",
+    "addr:street": "Falls of Neuse Road",
+    "branch": "North Ridge Shopping Center",
+    "brand": "Harris Teeter",
+    "brand:wikidata": "Q5665067",
+    "name": "Harris Teeter",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "phone": "+1 919-878-6727",
+    "ref": "0970034409",
+    "shop": "supermarket",
+    "website": "https://www.harristeeter.com/stores/grocery/nc/raleigh/north-ridge-shopping-center/097/00344"
+   }
+  },
+  {
+   "type": "node",
+   "id": 904508327,
+   "lat": 35.8687627,
+   "lon": -78.6226465,
+   "tags": {
+    "addr:city": "Raleigh",
+    "addr:housenumber": "6325",
+    "addr:state": "NC",
+    "addr:street": "Falls of Neuse Road",
+    "brand": "The Fresh Market",
+    "brand:wikidata": "Q7735265",
+    "name": "The Fresh Market",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "type": "node",
+   "id": 975728363,
+   "lat": 35.7355795,
+   "lon": -78.7805069,
+   "tags": {
+    "addr:city": "Cary",
+    "addr:housenumber": "2080",
+    "addr:postcode": "27511",
+    "addr:state": "NC",
+    "addr:street": "Kildaire Farm Road",
+    "branch": "Crescent Commons",
+    "brand": "Harris Teeter",
+    "brand:wikidata": "Q5665067",
+    "check_date:opening_hours": "2026-10-23",
+    "name": "Harris Teeter",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "phone": "+1 919-858-9978",
+    "ref": "0970025709",
+    "shop": "supermarket",
+    "website": "https://www.harristeeter.com/stores/grocery/nc/cary/crescent-commons/097/00257",
+    "wheelchair": "yes"
+   }
+  }
+ ]
+}

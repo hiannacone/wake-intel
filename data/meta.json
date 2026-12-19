@@ -1,0 +1,60 @@
+{
+ "datasets": {
+  "delinquency": {
+   "label": "Delinquency",
+   "source": "Wake County delinquent real estate file",
+   "as_of": "2026-12-17",
+   "refreshed": "2026-12-18"
+  },
+  "foreclosure": {
+   "label": "Foreclosures",
+   "source": "Wake County tax foreclosure list",
+   "as_of": "2026-11-18",
+   "refreshed": "2026-12-18"
+  },
+  "flu": {
+   "label": "Future land use of signal parcels",
+   "source": "Adopted future-land-use plans listed in data/flu_services.json (point-in-polygon on each parcel's centroid)",
+   "as_of": "2026-12-19",
+   "refreshed": "2026-12-19"
+  },
+  "schools": {
+   "label": "Schools",
+   "source": "WCPSS school locations, Wake County charter & college layers",
+   "as_of": "2026-12-18",
+   "refreshed": "2026-12-18"
+  },
+  "restaurants": {
+   "label": "Restaurants",
+   "source": "Wake County food-service permits",
+   "as_of": "2026-12-18",
+   "refreshed": "2026-12-18"
+  },
+  "hospitals": {
+   "label": "Hospitals",
+   "source": "CMS Hospital General Information",
+   "as_of": "2026-12-18",
+   "refreshed": "2026-12-18"
+  },
+  "grocery": {
+   "label": "Grocery",
+   "source": "Wake County food permits + OpenStreetMap",
+   "as_of": "2026-12-18",
+   "refreshed": "2026-12-18"
+  },
+  "zoning_key": {
+   "label": "Zoning district meanings",
+   "source": "Each town's adopted zoning ordinance (UDO/LDO), cited per jurisdiction in the zoning guide",
+   "as_of": "2026-12-19",
+   "refreshed": null,
+   "checked": "2026-12-19",
+   "unmapped": 0
+  },
+  "flu_key": {
+   "label": "Future land use meanings",
+   "source": "PlanWake area plans",
+   "as_of": null,
+   "refreshed": null
+  }
+ }
+}

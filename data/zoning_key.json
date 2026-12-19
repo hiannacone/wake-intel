@@ -1,0 +1,499 @@
+{
+ "exact": {
+  "Raleigh": {
+   "R-1": "Residential-1: single-unit living, up to 1 unit per acre",
+   "R-2": "Residential-2: single-unit living, up to 2 units per acre",
+   "R-4": "Residential-4: mostly single-unit living, up to 4 units per acre",
+   "R-6": "Residential-6: single-unit and two-unit living, up to 6 units per acre",
+   "R-10": "Residential-10: single-unit, two-unit and townhouse living, up to 10 units per acre",
+   "RX": "Residential Mixed Use: residential building types and housing options above 10 units per acre, limited retail and services",
+   "OP": "Office Park: office, employment and limited support uses in a park setting",
+   "OX": "Office Mixed Use: office and residential uses with limited retail",
+   "NX": "Neighborhood Mixed Use: neighborhood-scale retail, services, office and housing",
+   "CX": "Commercial Mixed Use: a wide range of retail, office and residential uses",
+   "DX": "Downtown Mixed Use: intense mixed use in and near downtown",
+   "IX": "Industrial Mixed Use: light industrial plus a broad range of commercial and residential uses",
+   "CMP": "Campus: large institutional campuses such as universities and hospitals",
+   "AP": "Agricultural Productive: agriculture and very low density residential",
+   "CM": "Conservation Management: open space, greenways and environmentally sensitive land",
+   "IH": "Heavy Industrial",
+   "MH": "Manufactured Housing",
+   "PD": "Planned Development: uses and density set by the approved master plan"
+  },
+  "Wake County": {
+   "R-80W": "Residential-80W: watershed critical area, max 0.50 units per acre",
+   "R-40W": "Residential-40W: watershed (outside critical area), max 1.00 unit per acre",
+   "R-80": "Residential-80: very low density single-family, max 0.50 units per acre",
+   "R-40": "Residential-40: low density single-family, max 1.00 unit per acre",
+   "R-30": "Residential-30: low density single-family (the county's most common district), max 1.45 units per acre",
+   "R-20": "Residential-20: low to moderate density single-family, max 2.17 units per acre",
+   "R-15": "Residential-15: low to moderate density single-family, max 2.90 units per acre",
+   "R-10": "Residential-10: moderate density single-family, max 4.35 units per acre",
+   "R-5": "Residential-5: moderate density, single-family or multifamily at 5,000 sq ft of land per unit, max 8.70 units per acre",
+   "HD": "Highway District: low density residential like R-30 (max 1.45 units per acre); a wide range of nonresidential uses with a special use permit",
+   "RMH": "Residential Mobile Homes: manufactured home parks, max 5.84 units per acre",
+   "O&I": "Office and Institutional",
+   "GB": "General Business: indoor retail and service uses",
+   "HC": "Heavy Commercial: indoor and outdoor retail and service uses",
+   "I-1": "Industrial-I: manufacturing, processing, storage and distribution (no junk storage)",
+   "I-2": "Industrial-II: manufacturing, processing, storage and distribution, including screened junk storage/salvage",
+   "RA": "Research Applications: research uses tied to Research Triangle Park, max 0.125 lots per acre",
+   "AD-1": "Airport-I: industrial, commercial and other nonresidential uses near RDU; no new residential",
+   "AD-2": "Airport-II: industrial, commercial and other nonresidential uses near RDU; no new residential",
+   "PD": "Planned Development: uses and density set by the approved master plan",
+   "CMU": "Classic Mixed-Use: residential, shopping, employment and recreation in a designated activity center",
+   "RMU": "Residential Mixed-Use: unified residential development mixing apartments, condominiums, townhouses and single-family homes"
+  },
+  "Wake County overlays": {
+   "SHOD": "Special Highway Overlay District: keeps a wooded, scenic corridor along designated highways",
+   "RCOD-1": "Resource Conservation Overlay District 1: water quality protection around Robersons Pond / Bass Lake",
+   "RCOD-2": "Resource Conservation Overlay District 2: water quality protection around Robersons Pond / Bass Lake",
+   "WSO-3CA": "Water Supply Watershed critical area overlay district: tighter development limits near a drinking water source",
+   "WSO-2NC": "Water Supply Watershed II (non-critical area) overlay district",
+   "WSO-3NC": "Water Supply Watershed III (non-critical area) overlay district",
+   "WSO-4P-1": "Water Supply Watershed IV protected area overlay district 1",
+   "WSO-4P-2": "Water Supply Watershed IV protected area overlay district 2",
+   "AO": "Airport overlay district"
+  },
+  "Airport zoning": {
+   "AD-1": "Airport-I (Wake County): nonresidential uses near RDU; no new residential",
+   "AD-2": "Airport-II (Wake County): nonresidential uses near RDU; no new residential",
+   "HD": "Highway District (Wake County): low density residential, max 1.45 units per acre; nonresidential uses by special use permit",
+   "R-30": "Residential-30 (Wake County): low density single-family, max 1.45 units per acre",
+   "R-40": "Residential-40 (Wake County): low density single-family, max 1.00 unit per acre"
+  },
+  "Apex": {
+   "RA": "Residential Agricultural: average lot 5 acres or more",
+   "RR": "Rural Residential: average lot 1 acre or more",
+   "LD": "Low Density Residential: single-family up to 3 units per acre",
+   "MD": "Medium Density Residential: single-family and duplexes up to 6 units per acre",
+   "HD SF": "High Density Single-Family Residential: single-family and duplexes up to 8 units per acre",
+   "HD MF": "High Density Multi-Family Residential: townhouses, apartments and 2-4 unit buildings up to 14 units per acre",
+   "MH": "Manufactured Housing Residential: manufactured and other single-family/multifamily housing up to 6 units per acre",
+   "MHP": "Mobile Home Park: up to 8 units per acre",
+   "MORR": "Mixed Office-Residential-Retail: small-lot single-family, duplexes and small office/retail",
+   "O&I": "Office and Institutional",
+   "B1": "Neighborhood Business",
+   "B2": "Downtown Business: high-intensity mixed use, residential on upper floors",
+   "B3": "Transitional Business",
+   "PC": "Planned Commercial: moderate to high intensity retail at major intersections",
+   "TF": "Tech/Flex: office, institutional, research and development, light industrial and flex space",
+   "LI": "Light Industrial",
+   "HI": "Heavy Industrial",
+   "CB": "Conservation Buffer: publicly owned environmental land, not developable",
+   "MEC": "Major Employment Center (conditional zoning only)",
+   "TND": "Traditional Neighborhood District: mixed-use, neo-traditional neighborhood (conditional zoning only)",
+   "PUD": "Planned Unit Development: uses and density set by the approved plan (conditional zoning only)",
+   "SD": "Sustainable Development (conditional zoning only)"
+  },
+  "Angier": {
+   "RA-30": "Residential Agricultural, 30,000 sq ft lots",
+   "R-15": "Residential, 15,000 sq ft lots",
+   "R-10": "Residential, 10,000 sq ft lots",
+   "R-6": "Residential, 6,000 sq ft lots",
+   "R-10-C-1": "Residential R-10, conditional district (shown as multifamily on the town zoning map)",
+   "R-6-C": "Residential R-6, conditional district (shown as multifamily on the town zoning map)",
+   "CB": "Central Business",
+   "CP": "Commerce Park",
+   "GC": "General Commercial",
+   "O&I": "Office and Institutional",
+   "OSR": "Open Space and Recreation"
+  },
+  "Cary": {
+   "R80": "Residential R-80: 80,000 sq ft lots, about 0.54 units per acre",
+   "R40": "Residential R-40: 40,000 sq ft lots, about 1.08 units per acre",
+   "R20": "Residential R-20: 20,000 sq ft lots, about 2.17 units per acre",
+   "R12": "Residential R-12: single-unit, 12,000 sq ft lots, about 3.63 units per acre",
+   "R8": "Residential R-8: single-unit, 8,000 sq ft lots",
+   "TR": "Transitional Residential: a variety of residential types but no multifamily buildings; infill under 10 acres",
+   "RMF": "Residential Multi-Family: multifamily and patio homes, max 12 units per acre",
+   "R/R": "Resource/Recreation: parks, open space and watershed protection",
+   "OI": "Office and Institutional",
+   "GC": "General Commercial",
+   "CT": "Walnut Street Corridor Transitional: offices and personal services between neighborhoods and the corridor",
+   "ORD": "Office/Research and Development: employment, office, institutional, R&D and light manufacturing",
+   "I": "Industrial: clean industry, warehousing and outdoor amusement",
+   "TC": "Town Center: downtown Cary (mixed-use subdistricts)",
+   "MXD": "Mixed Use District: rezoned with a preliminary development plan",
+   "PDDMAJOR": "Planned Development District (major): uses per the approved plan",
+   "PDDMINOR": "Planned Development District (minor): uses per the approved plan"
+  },
+  "Fuquay-Varina": {
+   "RC": "Resource Conservation: agriculture, forestry and protected land, max 1 home per 3 acres",
+   "RA": "Residential Agricultural: large-lot single-family, 20,000 sq ft lots (30,000 on septic), max 2.18 units per acre",
+   "RLD": "Residential Low Density: single-family, max 3 units per acre",
+   "RMD": "Residential Medium Density: single-family on 10,000 sq ft lots, about 4.36 units per acre",
+   "RHD": "Residential High Density: multifamily, townhouses, duplexes and triplexes up to 16 units per acre",
+   "O&I": "Office and Institutional",
+   "OI": "Office and Institutional",
+   "NC": "Neighborhood Commercial: small-scale retail and office, sites of 6 acres or less",
+   "CC": "Corridor Commercial: medium-scale retail, office and services at urban-center intersections",
+   "GC": "General Commercial: high intensity retail, office, regional shopping and employment",
+   "RLI": "Research Light Industrial: research, advanced manufacturing, offices, flex space and light industry",
+   "HI": "Heavy Industrial",
+   "DC-1": "Downtown Center-1: primary downtown retail district, form-based",
+   "DC-2": "Downtown Center-2: downtown transitional retail district, form-based",
+   "PUD": "Planned Unit Development: master-planned, residential up to 6 units per acre",
+   "RMU": "Residential Mixed-Use: housing types integrated with daily goods and services (master plan required)",
+   "CMU": "Commercial Mixed-Use: mainly commercial and office, with residential (master plan required)",
+   "EMU": "Employment Mixed-Use: office and light industrial employment (master plan required)",
+   "TCR": "Town Center Residential: residential near downtown with limited retail/office, max 10 units per acre",
+   "NMU*": "Not a district in the current LDO (amended 5-4-2026); likely a legacy mixed-use designation. Verify with Fuquay-Varina Planning",
+   "UMU*": "Not a district in the current LDO (amended 5-4-2026); likely a legacy mixed-use designation. Verify with Fuquay-Varina Planning",
+   "RMU*": "Residential Mixed-Use (the asterisk marks a variant the LDO does not explain). Verify with Fuquay-Varina Planning"
+  },
+  "Garner": {
+   "RA": "Rural Agricultural: agriculture and large-lot single-family, max 1 unit per acre",
+   "R2": "Residential 2: mostly single-family, max 2 units per acre",
+   "R4": "Residential 4: mostly single-family, max 4 units per acre",
+   "R8": "Residential 8: single-family plus house-scale multifamily, max 8 units per acre",
+   "MF-A": "Multifamily A: neighborhood-scale multifamily and townhouses up to 3 stories",
+   "MF-B": "Multifamily B: more intense multifamily in larger buildings of 3+ stories",
+   "RMH": "Manufactured Home Park",
+   "NMX": "Neighborhood Mixed Use: low-intensity offices, services and small retail serving nearby neighborhoods",
+   "CMX": "Commercial Mixed Use: community-wide retail, services and offices",
+   "TBD": "Traditional Business District: downtown-style storefronts, residential on upper floors",
+   "AC": "Activity Center: dense, walkable mixed use; high-rise and block-scale redevelopment expected",
+   "LI": "Light Industrial: low-intensity industry inside buildings, no outdoor storage",
+   "HI": "Heavy Industrial"
+  },
+  "Holly Springs": {
+   "RR": "Rural Residential: agriculture and very low density residential, max 0.5 units per acre",
+   "SR": "Suburban Residential: low to medium density detached homes, max 3 units per acre",
+   "NR": "Neighborhood Residential: detached and attached homes, max 5 units per acre",
+   "NCR": "Neighborhood Center Residential: detached, attached and small apartment buildings, max 8 units per acre",
+   "MXR": "Mixed-Use Residential: homes, small and larger apartment buildings and limited commercial, max 15 units per acre",
+   "NMX": "Neighborhood Mixed-Use: neighborhood retail and services, housing encouraged",
+   "DMX": "Downtown Mixed-Use: central Main Street core, housing encouraged",
+   "RMX": "Regional Mixed-Use: regional shopping, office, entertainment and housing",
+   "CB": "Community Business: moderate to high intensity commercial on major corridors",
+   "SP": "Special District: major employment, medical, office and institutional campuses (conditional zoning only)",
+   "IVMX": "Innovation Village Mixed-Use: business park with light manufacturing, offices, housing and a mixed-use core",
+   "BRT": "Business and Research Technology: office, industrial, warehousing and flex employment",
+   "HI": "Heavy Industrial (conditional zoning only)",
+   "PUD": "Planned Unit Development: approved under earlier rules; uses per the approved plan"
+  },
+  "Knightdale": {
+   "OSP": "Open Space Preserve: permanently protected open space",
+   "RT": "Rural Transition",
+   "RR1": "Rural Residential",
+   "GR3": "General Residential Low Density",
+   "GR8": "General Residential Medium Density",
+   "UR12": "Urban Residential",
+   "RMX": "Residential Mixed-Use",
+   "NMX": "Neighborhood Mixed-Use",
+   "TC": "Town Center",
+   "HB": "Highway Business",
+   "BO": "Business Office",
+   "MI": "Manufacturing and Industrial",
+   "MQ": "Mining and Quarrying"
+  },
+  "Morrisville": {
+   "PGO": "Park/Greenway/Open Space",
+   "VLDR": "Very Low Density Residential: single-family, max 1 unit per net acre",
+   "LDR": "Low Density Residential: single-family, 1 to 4.5 units per net acre",
+   "MDR": "Medium Density Residential: mixed housing types, 4.5 to 7.5 units per net acre",
+   "HDR": "High Density Residential: mixed housing types, more than 7.5 units per net acre",
+   "NAC": "Neighborhood Activity Center: moderate scale mixed-use village center",
+   "BAC": "Business Activity Center: retail, residential and office near office/industrial concentrations",
+   "CAC": "Community Activity Center: community-wide employment, retail and mixed use at key intersections",
+   "RAC": "Regional Activity Center: regional employment, retail and mixed use at major interchanges",
+   "TOD": "Transit-Oriented Development: transit-supportive mixed use near a station",
+   "HCV": "Historic Crossroads Village: historic preservation, compatible infill and small-scale retail/office",
+   "MS": "Main Street: Town Center gathering place with local retail, civic, office and residential uses",
+   "TCC": "Town Center Commercial: small-scale retail, office and services plus higher-density residential",
+   "TCR": "Town Center Residential: mixed housing near Main Street, 8 to 12 units per acre east of NC 54",
+   "RT": "Residential Transition: moderate residential densities between Aviation Pkwy and RNP",
+   "RNP": "Residential Neighborhood Preservation: low density single-family and manufactured homes only",
+   "CC": "Corridor Commercial: retail, office, small business parks and higher-density residential on main corridors",
+   "OI": "Office/Institutional: large-scale offices, R&D parks and corporate headquarters",
+   "IM": "Industrial Management: manufacturing, distribution, warehouses, flex space and business parks",
+   "MUPD": "Mixed Use Planned Development: uses per the approved plan",
+   "MSPD": "Main Street Planned Development: uses per the approved plan"
+  },
+  "Rolesville": {
+   "RL": "Residential Low Density: single-family, max 2 units per acre (20,000 sq ft lots)",
+   "RM": "Residential Medium Density: max 3 units per net acre (5 with clustering)",
+   "RH": "Residential High Density: attached, duplex and multifamily; 6 units per acre single-family, 8 age-restricted",
+   "MH": "Manufactured Home: may include a mobile home park",
+   "GC": "General Commercial",
+   "CH": "Commercial Highway: motorist-oriented retail and services",
+   "OP": "Office and Professional: offices and medical, a transition district",
+   "BT": "Business, Industry and Technology: offices, headquarters and R&D in a campus setting",
+   "GI": "General Industrial",
+   "TC": "Town Center: mixed residential and nonresidential",
+   "AC": "Activity Center Mixed-Use: residential and nonresidential at major intersections and corridors",
+   "NC": "Neighborhood Center Mixed-Use: suburban, with limited small-scale commercial",
+   "R&PUD": "Planned unit development (retired district: existing PUDs build out under their approved plans)"
+  },
+  "Wake Forest": {
+   "OS": "Open Space: environmentally sensitive and publicly owned recreation land",
+   "RD": "Rural Holding District: land limited by lack of utilities, poor soils or steep slopes",
+   "GR3": "General Residential 3: existing suburban single-family subdivisions",
+   "GR5": "General Residential 5: existing suburban single-family subdivisions",
+   "GR10": "General Residential 10: existing suburban single-family subdivisions",
+   "UR": "Urban Residential: single-family, duplexes, townhouses and small apartments, max 10 units per acre",
+   "RMX": "Residential Mixed-Use: small homes and multifamily in high density neighborhoods, max 24 units per acre",
+   "NMX": "Neighborhood Mixed-Use: pedestrian-scaled mixed use serving nearby neighborhoods",
+   "RA HC": "Renaissance Area Historic Core: White Street 'Main Street' area, retail below, office/residential above",
+   "UMX": "Urban Mixed-Use: community-scale commercial, residential and office, retail at street level",
+   "NB": "Neighborhood Business: lower intensity retail and services near neighborhoods",
+   "HB": "Highway Business: offices, services and retail on major thoroughfares",
+   "ICD": "Institutional Campus Development: academic, religious, government and health campuses over 10 acres",
+   "LI": "Light Industrial",
+   "HI": "Heavy Industrial",
+   "PUD": "Planned Unit Development: uses per the approved plan"
+  },
+  "Wendell": {
+   "RA": "Rural Agriculture",
+   "RR": "Rural Residential",
+   "R2": "Residential R2",
+   "R3": "Residential R3",
+   "R4": "Residential R4",
+   "R7": "Residential R7",
+   "NC": "Neighborhood Center",
+   "CMX": "Corridor Mixed Use",
+   "CC": "Community Center",
+   "DMX": "Downtown Mixed Use",
+   "MH": "Manufactured Home Park",
+   "CH": "Highway Commercial",
+   "MI": "Manufacturing and Industrial",
+   "TND": "Traditional Neighborhood Development (planned district)"
+  },
+  "Zebulon": {
+   "R1": "Residential Watershed",
+   "R2": "Residential Suburban",
+   "R4": "Residential Neighborhood",
+   "R6": "Residential Urban",
+   "RMF": "Residential Multi-Family",
+   "NC": "Neighborhood Commercial",
+   "GC": "General Commercial",
+   "HC": "Heavy Commercial",
+   "LI": "Light Industrial",
+   "CI": "Campus Industrial",
+   "HI": "Heavy Industrial",
+   "OI": "Office and Institutional",
+   "DTP": "Downtown Periphery",
+   "DTC": "Downtown Core",
+   "PD": "Planned Development: uses per the approved plan",
+   "R-13-SUD": "Residential 13 Special Use District (legacy; no new land may be zoned this way after 2020)",
+   "CA-SUD": "Commercial Amusement Special Use District: stadiums, arenas and venues for 1,000+ people (legacy)"
+  }
+ },
+ "patterns": {
+  "Wake County": [
+   [
+    "^CU-(.+)$",
+    "{base} (conditional use district: rezoned with site-specific conditions; check the approved conditions)",
+    "CU-…"
+   ]
+  ],
+  "Wake County overlays": [
+   [
+    "^WSO-?(.*)$",
+    "Water supply watershed overlay district ({code})",
+    "WSO-…"
+   ]
+  ],
+  "Apex": [
+   [
+    "^(.+)-CZ$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-CZ"
+   ],
+   [
+    "^(.+)-CU$",
+    "{base} (conditional use district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-CU"
+   ]
+  ],
+  "Angier": [
+   [
+    "^CZ[- ](.+)$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "CZ-…"
+   ],
+   [
+    "^(.+)-C$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-C"
+   ]
+  ],
+  "Cary": [
+   [
+    "^(.+)-C$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-C"
+   ],
+   [
+    "^(.+?)CU$",
+    "{base} (conditional use district: rezoned with site-specific conditions; check the approved conditions)",
+    "…CU"
+   ]
+  ],
+  "Fuquay-Varina": [
+   [
+    "^(.+)-CZD$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-CZD"
+   ]
+  ],
+  "Garner": [
+   [
+    "^(.+)-C$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-C"
+   ]
+  ],
+  "Holly Springs": [
+   [
+    "^(.+?)[ -]CD$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "… CD"
+   ]
+  ],
+  "Knightdale": [
+   [
+    "^(\\S+) CD$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "… CD"
+   ],
+   [
+    "^(\\S+) PUD$",
+    "{base}, inside a Planned Unit Development overlay (master plan governs)",
+    "… PUD"
+   ],
+   [
+    "^(\\S+) MHD$",
+    "{base}, inside the Manufactured Home overlay district",
+    "… MHD"
+   ]
+  ],
+  "Morrisville": [
+   [
+    "^C-(.+)$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "C-…"
+   ],
+   [
+    "^(.+)-GO$",
+    "{base}, inside the Gateway Overlay",
+    "…-GO"
+   ]
+  ],
+  "Rolesville": [
+   [
+    "^(.+)-CZ$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-CZ"
+   ]
+  ],
+  "Wendell": [
+   [
+    "^(.+)-CD$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-CD"
+   ],
+   [
+    "^PUD-\\d+-\\d+$",
+    "Planned unit development approved under case {code}: uses and density per its approved master plan",
+    "PUD-yy-nn"
+   ]
+  ],
+  "Zebulon": [
+   [
+    "^(.+)-C$",
+    "{base} (conditional district: rezoned with site-specific conditions; check the approved conditions)",
+    "…-C"
+   ],
+   [
+    "^(.+)-MHO$",
+    "{base}, inside the Manufactured Home Overlay",
+    "…-MHO"
+   ]
+  ]
+ },
+ "sources": {
+  "Raleigh": {
+   "title": "Raleigh UDO; district, height, frontage and conditional status are read from the city's own fields",
+   "url": "https://udo.raleighnc.gov/",
+   "as_of": "live service"
+  },
+  "Wake County": {
+   "title": "Wake County UDO, zoning district descriptions (wake.gov 'Zoning Districts' page)",
+   "url": "https://www.wake.gov/departments-government/zoning-and-subdivision/zoning-districts",
+   "as_of": "2026-12-18"
+  },
+  "Wake County overlays": {
+   "title": "Wake County UDO, overlay district descriptions",
+   "url": "https://www.wake.gov/departments-government/zoning-and-subdivision/zoning-districts",
+   "as_of": "2026-12-18"
+  },
+  "Airport zoning": {
+   "title": "Wake County district codes on the RDU airport-area zoning layer (same meanings as Wake County)",
+   "url": "https://www.wake.gov/departments-government/zoning-and-subdivision/zoning-districts",
+   "as_of": "2026-12-18"
+  },
+  "Apex": {
+   "title": "Apex UDO Article 3, Zoning Districts (May 28, 2026)",
+   "url": "https://www.apexnc.org/DocumentCenter/View/540",
+   "as_of": "2026-05-28"
+  },
+  "Angier": {
+   "title": "Town of Angier official zoning map legend (Harnett County GIS, 2018)",
+   "url": "https://www.angier.org/DocumentCenter/View/1083/Zoning-Map",
+   "as_of": "2018-10-09"
+  },
+  "Cary": {
+   "title": "Cary Land Development Ordinance, Section 4.2 district descriptions",
+   "url": "https://www.carync.gov/projects-initiatives/land-development-ordinance",
+   "as_of": "2023-06-06"
+  },
+  "Fuquay-Varina": {
+   "title": "Fuquay-Varina Land Development Ordinance, Articles C-E (amended 5-4-2026)",
+   "url": "https://online.flippingbook.com/view/1031340238/",
+   "as_of": "2026-05-04"
+  },
+  "Garner": {
+   "title": "Garner UDO version 4.0 (effective November 3, 2026), Article 5",
+   "url": "https://www.garnernc.gov/home/showpublisheddocument/14279/639307034067200000",
+   "as_of": "2026-11-03"
+  },
+  "Holly Springs": {
+   "title": "Holly Springs UDO Section 2, Districts (Supplement #7)",
+   "url": "https://www.hollyspringsnc.gov/DocumentCenter/View/37679",
+   "as_of": "2026-12-18"
+  },
+  "Knightdale": {
+   "title": "Knightdale UDO Chapter 2, Establishment of Districts",
+   "url": "https://www.knightdalenc.gov/sites/default/files/uploads/developmentservices/udo/02_establishment_of_districts_051822_0.pdf",
+   "as_of": "2022-05-18"
+  },
+  "Morrisville": {
+   "title": "Morrisville UDO Article 3 (adopted version, February 2025, updated 4-29-25)",
+   "url": "https://user-cjghrlw.cld.bz/UDO-Adopted-Version-February-2025-BAC-Updated-4-29-25",
+   "as_of": "2025-04-29"
+  },
+  "Rolesville": {
+   "title": "Rolesville LDO Section 3, Zoning Districts (amended 6-16-2026)",
+   "url": "https://www.rolesvillenc.gov/",
+   "as_of": "2026-06-16"
+  },
+  "Wake Forest": {
+   "title": "Wake Forest UDO Chapter 2 (July 19, 2022); codes match the town's March 2026 zoning map",
+   "url": "https://online.flippingbook.com/view/703728449",
+   "as_of": "2022-07-19"
+  },
+  "Wendell": {
+   "title": "Wendell UDO Chapter 2, District Provisions (Municode)",
+   "url": "https://library.municode.com/nc/wendell/codes/code_of_ordinances?nodeId=UNDEORUD_CH2DIPR",
+   "as_of": "2026-12-18"
+  },
+  "Zebulon": {
+   "title": "Zebulon UDO Article 3, Districts (American Legal Publishing)",
+   "url": "https://codelibrary.amlegal.com/codes/zebulon/latest/zebulon_nc_udo/0-0-0-2229",
+   "as_of": "2026-12-18"
+  }
+ },
+ "note": "Conditional districts (CU-, CZ-, C-, -C, -CD, -CU, -CZ, -CZD) are rezonings approved with site-specific conditions; the base district's standards apply except where the conditions say otherwise."
+}

@@ -1,0 +1,210 @@
+[
+ {
+  "attributes": {
+   "FID": 1,
+   "DESC_": "CURRENT",
+   "TAG": "001",
+   "NAME": "WCPSS at Crossroads I",
+   "NAME_SHORT": "CROSSROADS I",
+   "GRADELEVEL": "Administrative",
+   "CALENDAR": " ",
+   "ADDR_FULL": "5625 DILLARD DR, CARY, NC 27518",
+   "ADDR_NUM": "5625",
+   "STREET": "DILLARD DR",
+   "CITY": "CARY",
+   "ZIP": "27518",
+   "MAGNET": " ",
+   "BASE": "N",
+   "WEBSITE": " ",
+   "DISTRICT": "9",
+   "X": -78.736513,
+   "Y": 35.754131
+  },
+  "geometry": {
+   "x": -78.736513,
+   "y": 35.754131
+  }
+ },
+ {
+  "attributes": {
+   "FID": 48,
+   "DESC_": "CURRENT",
+   "TAG": "370",
+   "NAME": "Centennial Campus Middle School",
+   "NAME_SHORT": "CENTENNIAL CAMPUS MS",
+   "GRADELEVEL": "Middle",
+   "CALENDAR": "Modified",
+   "ADDR_FULL": "1900 MAIN CAMPUS DR, RALEIGH, NC 27606",
+   "ADDR_NUM": "1900",
+   "STREET": "MAIN CAMPUS DR",
+   "CITY": "RALEIGH",
+   "ZIP": "27606",
+   "MAGNET": "Magnet",
+   "BASE": "Y",
+   "WEBSITE": "https://www.wcpss.net/centennialms",
+   "DISTRICT": "5",
+   "X": -78.688217,
+   "Y": 35.757976
+  },
+  "geometry": {
+   "x": -78.688217,
+   "y": 35.757976
+  }
+ },
+ {
+  "attributes": {
+   "FID": 80,
+   "DESC_": "CURRENT",
+   "TAG": "434",
+   "NAME": "Hilltop Needmore Road Elementary School",
+   "NAME_SHORT": "HILLTOP NEEDMORE RD ES",
+   "GRADELEVEL": "Elementary",
+   "CALENDAR": "Year Round, Track 4 Only",
+   "ADDR_FULL": "4551 HILLTOP NEEDMORE RD, FUQUAY-VARINA, NC 27526",
+   "ADDR_NUM": "4551",
+   "STREET": "HILLTOP NEEDMORE RD",
+   "CITY": "FUQUAY-VARINA",
+   "ZIP": "27526",
+   "MAGNET": " ",
+   "BASE": "Y",
+   "WEBSITE": "https://www.wcpss.net/p/~board/new-construction-school-facilities-128903/post/hilltop-needmore-road-elementary-275836-146669",
+   "DISTRICT": "2",
+   "X": -78.737673,
+   "Y": 35.629826
+  },
+  "geometry": {
+   "x": -78.737673,
+   "y": 35.629826
+  }
+ },
+ {
+  "attributes": {
+   "FID": 52,
+   "DESC_": "FUTURE",
+   "TAG": "M18",
+   "NAME": "M-18 @ Woods Creek Elementary Site",
+   "NAME_SHORT": "M-18 MS SITE",
+   "GRADELEVEL": "Middle",
+   "CALENDAR": " ",
+   "ADDR_FULL": " ",
+   "ADDR_NUM": " ",
+   "STREET": " ",
+   "CITY": " ",
+   "ZIP": " ",
+   "MAGNET": " ",
+   "BASE": "N",
+   "WEBSITE": " ",
+   "DISTRICT": "8",
+   "X": -78.889477,
+   "Y": 35.681869
+  },
+  "geometry": {
+   "x": -78.889477,
+   "y": 35.681869
+  }
+ },
+ {
+  "attributes": {
+   "FID": 11,
+   "DESC_": "CURRENT",
+   "TAG": "304",
+   "NAME": "Adams Elementary School",
+   "NAME_SHORT": "ADAMS ES",
+   "GRADELEVEL": "Elementary",
+   "CALENDAR": "Year Round",
+   "ADDR_FULL": "805 CARY TOWNE BLVD, CARY, NC 27511",
+   "ADDR_NUM": "805",
+   "STREET": "CARY TOWNE BLVD",
+   "CITY": "CARY",
+   "ZIP": "27511",
+   "MAGNET": " ",
+   "BASE": "Y",
+   "WEBSITE": "https://www.wcpss.net/adamses",
+   "DISTRICT": "9",
+   "X": -78.762123,
+   "Y": 35.776951
+  },
+  "geometry": {
+   "x": -78.762123,
+   "y": 35.776951
+  }
+ },
+ {
+  "attributes": {
+   "FID": 12,
+   "DESC_": "CURRENT",
+   "TAG": "306",
+   "NAME": "Herbert Akins Road Elementary School",
+   "NAME_SHORT": "HERBERT AKINS RD ES",
+   "GRADELEVEL": "Elementary",
+   "CALENDAR": "Year Round",
+   "ADDR_FULL": "2255 HERBERT AKINS RD, FUQUAY-VARINA, NC 27526",
+   "ADDR_NUM": "2255",
+   "STREET": "HERBERT AKINS RD",
+   "CITY": "FUQUAY-VARINA",
+   "ZIP": "27526",
+   "MAGNET": " ",
+   "BASE": "Y",
+   "WEBSITE": "https://www.wcpss.net/herbertakinsroades",
+   "DISTRICT": "8",
+   "X": -78.80351,
+   "Y": 35.619873
+  },
+  "geometry": {
+   "x": -78.80351,
+   "y": 35.619873
+  }
+ },
+ {
+  "attributes": {
+   "FID": 13,
+   "DESC_": "CURRENT",
+   "TAG": "307",
+   "NAME": "Alston Ridge Elementary School",
+   "NAME_SHORT": "ALSTON RIDGE ES",
+   "GRADELEVEL": "Elementary",
+   "CALENDAR": "Year Round",
+   "ADDR_FULL": "11555 GREEN LEVEL CHURCH RD, CARY, NC 27519",
+   "ADDR_NUM": "11555",
+   "STREET": "GREEN LEVEL CHURCH RD",
+   "CITY": "CARY",
+   "ZIP": "27519",
+   "MAGNET": " ",
+   "BASE": "Y",
+   "WEBSITE": "https://www.wcpss.net/alstonridgees",
+   "DISTRICT": "7",
+   "X": -78.899029,
+   "Y": 35.859633
+  },
+  "geometry": {
+   "x": -78.899029,
+   "y": 35.859633
+  }
+ },
+ {
+  "attributes": {
+   "FID": 14,
+   "DESC_": "CURRENT",
+   "TAG": "308",
+   "NAME": "Apex Elementary School",
+   "NAME_SHORT": "APEX ES",
+   "GRADELEVEL": "Elementary",
+   "CALENDAR": "Traditional",
+   "ADDR_FULL": "700 TINGEN RD, APEX, NC 27502",
+   "ADDR_NUM": "700",
+   "STREET": "TINGEN RD",
+   "CITY": "APEX",
+   "ZIP": "27502",
+   "MAGNET": " ",
+   "BASE": "Y",
+   "WEBSITE": "https://www.wcpss.net/apexes",
+   "DISTRICT": "8",
+   "X": -78.856635,
+   "Y": 35.721466
+  },
+  "geometry": {
+   "x": -78.856635,
+   "y": 35.721466
+  }
+ }
+]

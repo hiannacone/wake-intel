@@ -1,0 +1,92 @@
+[
+ {
+  "attributes": {
+   "OBJECTID": 2,
+   "School_Name": "Pine Springs Preparatory Remote Academy",
+   "URL_School_Address": "https://www.pinespringsprep.org",
+   "Grade_Level_Current": "04:05:06:07:08:09:10:11",
+   "School_Calendar_Description": "Traditional",
+   "Address": "220 Rosewood Centre Dr",
+   "City": "Holly Springs",
+   "State": "NC",
+   "Zip": "27540",
+   "VIRTUAL_STATUS": "FULLVIRTUAL"
+  },
+  "geometry": {
+   "x": -78.83717625121042,
+   "y": 35.6785355997051
+  }
+ },
+ {
+  "attributes": {
+   "OBJECTID": 1,
+   "School_Name": "Rolesville Charter Academy",
+   "URL_School_Address": "https://www.nhaschools.com/schools/rolesville",
+   "Grade_Level_Current": "KG:01:02:03:04:05:06:07:08",
+   "School_Calendar_Description": "Traditional",
+   "Address": "908 Eagle Scholars Drive",
+   "City": "Rolesville",
+   "State": "NC",
+   "Zip": "27571",
+   "VIRTUAL_STATUS": "NOTVIRTUAL"
+  },
+  "geometry": {
+   "x": -78.48029820237322,
+   "y": 35.90963474980598
+  }
+ },
+ {
+  "attributes": {
+   "OBJECTID": 2,
+   "School_Name": "Pine Springs Preparatory Remote Academy",
+   "URL_School_Address": "https://www.pinespringsprep.org",
+   "Grade_Level_Current": "04:05:06:07:08:09:10:11",
+   "School_Calendar_Description": "Traditional",
+   "Address": "220 Rosewood Centre Dr",
+   "City": "Holly Springs",
+   "State": "NC",
+   "Zip": "27540",
+   "VIRTUAL_STATUS": "FULLVIRTUAL"
+  },
+  "geometry": {
+   "x": -78.83717625121042,
+   "y": 35.6785355997051
+  }
+ },
+ {
+  "attributes": {
+   "OBJECTID": 3,
+   "School_Name": "Pine Springs Preparatory Academy",
+   "URL_School_Address": "http://www.pinespringsprep.org",
+   "Grade_Level_Current": "KG:01:02:03:04:05:06:07:08:09",
+   "School_Calendar_Description": "Traditional",
+   "Address": "220 Rosewood Centre Dr",
+   "City": "Holly Springs",
+   "State": "NC",
+   "Zip": "27540",
+   "VIRTUAL_STATUS": "SUPPVIRTUAL"
+  },
+  "geometry": {
+   "x": -78.83717625121042,
+   "y": 35.6785355997051
+  }
+ },
+ {
+  "attributes": {
+   "OBJECTID": 4,
+   "School_Name": "Carolina Charter Academy",
+   "URL_School_Address": "https://www.carolinacharter.org",
+   "Grade_Level_Current": "KG:01:02:03:04:05:06:07:08",
+   "School_Calendar_Description": "Traditional",
+   "Address": "8529 NC Highway 55",
+   "City": "Angier",
+   "State": "NC",
+   "Zip": "27501",
+   "VIRTUAL_STATUS": "NOTVIRTUAL"
+  },
+  "geometry": {
+   "x": -78.74489864919445,
+   "y": 35.53363622407371
+  }
+ }
+]

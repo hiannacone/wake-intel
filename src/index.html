@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wake County Property Intelligence: Acquisition Screening Tool</title>
+<style>/*@INLINE leaflet_css*/</style>
+<style>/*@INLINE app_css*/</style>
+<script>/*@INLINE leaflet_js*/</script>
+</head>
+<body>
+<div id="app">
+<div id="sidebar">
+  <div id="brand">
+    <h1>Wake County Property Intelligence: <span class="sub">Acquisition Screening Tool</span></h1>
+  </div>
+  <div id="panels">
+    <details class="section" open>
+      <summary>Search</summary>
+      <div class="sbody">
+        <div id="searchRow">
+          <input id="searchBox" placeholder="Owner, address, PIN, or REID…">
+          <button class="btn" id="searchBtn">Go</button>
+        </div>
+        <div class="note" id="searchNote"></div>
+        <div id="zipRow">
+          <input id="zipBox" list="zipList" placeholder="ZIP code — blank searches all of Wake County" autocomplete="off">
+          <button class="btn-ghost" id="zipClear" title="Clear ZIP filter">×</button>
+        </div>
+        <datalist id="zipList"></datalist>
+        <div class="note" id="zipNote">Pick or type a ZIP to restrict every search and filter to it.</div>
+      </div>
+    </details>
+    <details class="section" open id="resSection">
+      <summary>Results <span id="resCount" style="text-transform:none; color:var(--gold); font-weight:700;"></span></summary>
+      <div class="sbody">
+        <div class="resTools">
+          <label>Sort <select id="resSort"><option value="score">Acquisition Score</option><option value="tier">Distress tier</option></select></label>
+          <button class="btn-ghost" id="resExport" title="Download every result with its score breakdown">⬇ Excel</button>
+          <button class="btn-ghost" id="scoreCfgBtn" title="Change how the Acquisition Score is weighted">⚙ Score settings</button>
+        </div>
+        <div id="resList"></div>
+      </div>
+    </details>
+    <details class="section" open>
+      <summary>Shortlist <span id="slCount" style="text-transform:none; color:var(--gold); font-weight:700;"></span></summary>
+      <div class="sbody">
+        <div id="slList"><div class="note">Star parcels (★ in the detail panel) to build your acquisition shortlist. It's saved in this browser only.</div></div>
+        <div style="display:flex; gap:6px; margin-top:8px;">
+          <button class="btn-ghost" id="slExport">⬇ Export Excel</button>
+          <button class="btn-ghost" id="slClear">Clear all</button>
+        </div>
+      </div>
+    </details>
+    <details class="section" open>
+      <summary>Acquisition Presets</summary>
+      <div class="sbody">
+        <div style="display:flex; flex-wrap:wrap; gap:6px;">
+          <button class="btn-ghost preset" data-p="vacant">Vacant land</button>
+          <button class="btn-ghost preset" data-p="mf">Multifamily / apartments</button>
+          <button class="btn-ghost preset" data-p="distress">Distressed (all tiers)</button>
+          <button class="btn-ghost preset" data-p="reset">Reset all</button>
+        </div>
+        <div class="note">One-click starting points for acquisition screening — presets set the type/distress filters below, which you can then refine.</div>
+      </div>
+    </details>
+    <details class="section" open>
+      <summary>Distress &amp; Ownership Signals</summary>
+      <div class="sbody">
+        <label class="chk"><input type="checkbox" id="f_fc"><span class="swatch" style="background:var(--red)"></span>Tax foreclosure (docketed) — county-wide</label>
+        <label class="chk"><input type="checkbox" id="f_delq2"><span class="swatch" style="background:var(--orange)"></span>Tax delinquent, 2+ years — county-wide</label>
+        <label class="chk"><input type="checkbox" id="f_delq1"><span class="swatch" style="background:var(--yellow)"></span>Tax delinquent — county-wide</label>
+        <label class="chk"><input type="checkbox" id="f_inh"><span class="swatch" style="background:var(--purple)"></span>Inherited / heirs / estate</label>
+        <label class="chk"><input type="checkbox" id="f_abs"><span class="swatch" style="background:var(--teal)"></span>Absentee owner (proxy)</label>
+        <label class="chk"><input type="checkbox" id="f_oos"><span class="swatch" style="border:2px dashed var(--teal); background:#fff"></span>Out-of-state owner (proxy)</label>
+        <label class="chk"><input type="checkbox" id="f_vac"><span class="swatch" style="background:#555"></span>Vacancy proxy (absentee + delinquent)</label>
+        <label class="chk"><input type="checkbox" id="f_old"><span class="swatch" style="background:#6d4c41"></span>Long-held — deed 2010 or earlier (16+ yrs)</label>
+        <div class="note">Foreclosure, delinquent and long-held filters search the whole county. Inherited/proxy filters apply to parcels in the current view (zoom in), or refine a county-wide selection.</div>
+      </div>
+    </details>
+    <details class="section" open>
+      <summary>Property Type <button class="btn-ghost" id="typeAll" style="font-size:11px;padding:3px 8px">All</button></summary>
+      <div class="sbody">
+        <div id="typeList"><span class="note"><span class="spin"></span>Loading types from Wake County…</span></div>
+      </div>
+    </details>
+    <details class="section" open>
+      <summary>Acreage &amp; Assessed Value</summary>
+      <div class="sbody">
+        <div class="range-row">
+          <input id="acMin" type="number" min="0" step="0.1" placeholder="Min ac">
+          <span>to</span>
+          <input id="acMax" type="number" min="0" step="0.1" placeholder="Max ac">
+        </div>
+        <div class="range-row">
+          <input id="valMin" type="number" min="0" step="1000" placeholder="Min $">
+          <span>to</span>
+          <input id="valMax" type="number" min="0" step="1000" placeholder="Max $">
+          <button class="btn-ghost" id="acApply">Apply</button>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div id="colorBy">
+    <span>Color by:</span>
+    <label><input type="radio" name="colorBy" value="tier" id="cbTier">Distress tier</label>
+    <label><input type="radio" name="colorBy" value="score" id="cbScore">Score</label>
+  </div>
+  <div id="legend"></div>
+  <div id="disclaimer"><b>The signals are screening aids built from public records; verify them before acting.</b> Shortlist, score settings and letter details are saved in this browser only; nothing is shared through the link.</div>
+  <div id="status">Ready.</div>
+  <details id="about">
+    <summary>Data sources &amp; how to use</summary>
+    <div id="aboutBody"></div>
+  </details>
+</div>
+<div id="drawerShade"></div>
+<div id="map">
+  <button id="menuBtn" title="Filters, results and shortlist" aria-label="Open the filters and results panel">☰ <span id="menuCount"></span></button>
+  <div id="mStatus" aria-live="polite"></div>
+  <div id="svcBanner" role="alert"></div>
+  <div id="zoomHint">Zoom in to browse parcels — or set any filter to search all of Wake County</div>
+  <div id="zoneTip"></div>
+  <div id="zoneHint">Hover any district to see what it allows</div>
+  <div id="layersCard">
+    <button id="lcToggle" title="Adjust map layers">🗺&nbsp; Map layers <b id="lcChev">▾</b></button>
+    <div id="lcBody">
+      <div class="lcTitle"><span>adjust what's displayed on the map</span></div>
+      <div class="lcRow">
+        <label class="chk"><input type="radio" name="basemap" id="bmStreet" checked>Street</label>
+        <label class="chk"><input type="radio" name="basemap" id="bmAerial">Aerial</label>
+      </div>
+      <div class="lcSep"></div>
+      <label class="chk"><input type="checkbox" id="lyrZoning">Zoning districts</label>
+      <label class="chk"><input type="checkbox" id="lyrFlu">Future land use</label>
+      <button id="zoneHelp">What do the zones &amp; land uses mean?</button>
+    </div>
+  </div>
+  <div id="letterModal">
+    <div id="letterCard">
+      <div id="ltHead">
+        <b>Purchase-interest letter</b>
+        <button class="btn-ghost" id="ltReset" style="font-size:11.5px;padding:4px 9px">Restore wording</button>
+        <button id="ltClose">×</button>
+      </div>
+      <div id="ltSender">
+        <input id="sName" placeholder="Your name">
+        <input id="sTitle" placeholder="Your title">
+        <input id="sCompany" placeholder="Company" class="full">
+        <input id="sAddr" placeholder="Street address" class="full">
+        <input id="sCity" placeholder="City, State ZIP">
+        <input id="sPhone" placeholder="Phone">
+        <input id="sEmail" placeholder="Email" class="full">
+        <div class="hint">Saved in this browser only and reused for every letter. The company field starts blank. The letter below is editable — click into it to adjust wording before printing.</div>
+      </div>
+      <div id="ltBody" contenteditable="true" spellcheck="true"></div>
+      <div id="ltFoot">
+        <div class="note" id="ltNote"></div>
+        <button class="btn-ghost" id="ltCopy">Copy text</button>
+        <button class="btn-ghost" id="ltDocx">Download Word</button>
+        <button class="btn" id="ltPrint">Print / Save PDF</button>
+      </div>
+    </div>
+  </div>
+  <div id="zoneModal">
+    <div id="zoneModalCard">
+      <div id="zmHead">
+        <b>Zoning &amp; future land use guide</b>
+        <input id="zmSearch" placeholder="Filter by code, town, or use…">
+        <button id="zmClose">×</button>
+      </div>
+      <div id="zmBody"></div>
+    </div>
+  </div>
+  <div id="scoreDrawer" aria-hidden="true">
+    <div id="sdHead"><b>Score settings</b><button id="sdClose" title="Close">×</button></div>
+    <div id="sdBody"></div>
+  </div>
+  <button id="measureBtn" title="Measure distance & area">📏</button>
+  <div id="measureBox"></div>
+  <div id="navBar">
+    <button id="navPrev" title="Previous property (←)">◀</button>
+    <div id="navInfo"><span id="navPos"></span><span id="navAddr"></span></div>
+    <button id="navNext" title="Next property (→)">▶</button>
+    <button id="navClose" title="Close navigator">×</button>
+  </div>
+  <div id="detail">
+    <div id="sheetGrip" class="mOnly" title="Tap to expand or shrink"><span></span></div>
+    <div class="dhead">
+      <div><h3 id="dTitle"></h3><div class="pin" id="dPin"></div></div>
+      <div class="dheadBtns">
+        <button id="dPrev" class="mOnly" title="Previous property">◀</button>
+        <button id="dNext" class="mOnly" title="Next property">▶</button>
+        <button id="dLetter" title="Draft a purchase-interest letter to this owner">✉</button>
+        <button id="dclose" title="Close">×</button>
+      </div>
+    </div>
+    <div class="dbody">
+      <div id="dTags"></div>
+      <div class="dsec" id="dScoreSec"><h4>Acquisition Score <button class="linkBtn" id="dScoreCfg">⚙ Score settings</button></h4><div id="dScore"></div></div>
+      <div id="dActions">
+        <button class="btn" id="dExport">⬇ Excel report</button>
+        <button class="btn-ghost" id="dStar">☆ Shortlist</button>
+      </div>
+      <div id="dLinks">
+        <a id="lnkImaps" target="_blank" rel="noopener">Wake iMAPS record ↗</a>
+        <a id="lnkGmaps" target="_blank" rel="noopener">Google Maps ↗</a>
+      </div>
+      <div class="kv" id="dProps"></div>
+      <div class="dsec"><h4>Distress detail</h4><div id="dDistress" style="font-size:12.6px; line-height:1.5;"></div></div>
+      <div class="dsec"><h4>Zoning &amp; future land use</h4><div id="dZoning" style="font-size:12.6px; line-height:1.5;"></div></div>
+      <div class="dsec disc">The signals are screening aids built from public records; verify them before acting.</div>
+      <div class="dsec">
+        <h4>Radius analysis</h4>
+        <div id="radiusControls">
+          <input type="range" id="radiusSlider" min="0.25" max="5" step="0.25" value="1">
+          <span id="radiusVal">1.0 mi</span>
+          <button class="btn" id="radiusBtn">Scan</button>
+        </div>
+        <div id="radiusResults" class="note">Set a radius and press Scan for the full site-evaluation picture: transit &amp; highway access, schools, childcare, hospitals, grocery, shopping centres, restaurants, fitness, parks and more.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<div id="letterPrint"></div>
+
+<script id="wake-data">/*@INLINE data*/</script>
+<script>/*@INLINE app_js*/</script>
+</body>
+</html>

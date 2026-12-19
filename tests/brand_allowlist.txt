@@ -1,0 +1,11 @@
+# Organization names that may appear in dist/index.html (outside the embedded datasets).
+# Only names that were explicitly given in the build spec, or that a license requires, belong here.
+Wake County
+OpenStreetMap
+Esri
+Maxar
+Earthstar Geographics
+Google Maps
+Leaflet
+# Leaflet's BSD-2 license requires its copyright header to be kept: "(c) 2010-2011 CloudMade"
+CloudMade

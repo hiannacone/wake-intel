@@ -4,13 +4,13 @@
    "label": "Delinquency",
    "source": "Wake County delinquent real estate file",
    "as_of": "2026-12-17",
-   "refreshed": "2026-12-18"
+   "refreshed": "2026-12-19"
   },
   "foreclosure": {
    "label": "Foreclosures",
    "source": "Wake County tax foreclosure list",
    "as_of": "2026-11-18",
-   "refreshed": "2026-12-18"
+   "refreshed": "2026-12-19"
   },
   "flu": {
    "label": "Future land use of signal parcels",
@@ -21,26 +21,26 @@
   "schools": {
    "label": "Schools",
    "source": "WCPSS school locations, Wake County charter & college layers",
-   "as_of": "2026-12-18",
-   "refreshed": "2026-12-18"
+   "as_of": "2026-12-19",
+   "refreshed": "2026-12-19"
   },
   "restaurants": {
    "label": "Restaurants",
    "source": "Wake County food-service permits",
-   "as_of": "2026-12-18",
-   "refreshed": "2026-12-18"
+   "as_of": "2026-12-19",
+   "refreshed": "2026-12-19"
   },
   "hospitals": {
    "label": "Hospitals",
    "source": "CMS Hospital General Information",
-   "as_of": "2026-12-18",
-   "refreshed": "2026-12-18"
+   "as_of": "2026-12-19",
+   "refreshed": "2026-12-19"
   },
   "grocery": {
    "label": "Grocery",
    "source": "Wake County food permits + OpenStreetMap",
-   "as_of": "2026-12-18",
-   "refreshed": "2026-12-18"
+   "as_of": "2026-12-19",
+   "refreshed": "2026-12-19"
   },
   "zoning_key": {
    "label": "Zoning district meanings",
